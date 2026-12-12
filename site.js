@@ -55,29 +55,19 @@
   document.querySelectorAll('[data-accent]').forEach(button => button.addEventListener('click', () => {accent = button.dataset.accent; render();}));
   render();
 
-  const filmLink = document.querySelector('.film-link');
   const film = document.getElementById('film');
-  if (film && filmLink && film.showModal) {
-    const video = film.querySelector('video');
-    filmLink.setAttribute('aria-haspopup', 'dialog');
-    filmLink.addEventListener('click', event => {
-      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
-      event.preventDefault();
-      film.showModal();
-      video.poster = 'assets/film-poster.jpg';
-      video.src = filmLink.href;
-      // Native controls remain available if the browser requires another tap.
-      video.play().catch(() => {});
-    });
-    film.querySelector('button').addEventListener('click', () => film.close());
-    film.addEventListener('click', event => {
-      if (event.target === film) film.close();
-    });
-    film.addEventListener('close', () => {
-      if (film.open) return;
-      video.pause();
-      video.removeAttribute('src');
-      video.load();
-    });
+  const sound = document.querySelector('.film-sound');
+  function syncSound() {
+    const audible = !film.muted && film.volume > 0;
+    sound.classList.toggle('audible', audible);
+    sound.querySelector('span').textContent = audible ? '关闭原声' : '开启原声';
   }
+  sound.hidden = false;
+  sound.addEventListener('click', () => {
+    film.muted = !film.muted && film.volume > 0;
+    if (film.volume === 0) film.volume = 1;
+    if (!film.muted && film.paused) film.play().catch(() => {});
+  });
+  film.addEventListener('volumechange', syncSound);
+  syncSound();
 })();
