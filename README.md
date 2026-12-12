@@ -16,7 +16,7 @@ Todo MD 是原生 macOS 待办与文档应用，支持 Markdown、PDF、EPUB 阅
 
 ## 此仓库的用途
 
-这里只保存官网静态页面和公开展示图片。Releases 提供编译后的安装包、ZIP 和 SHA-256 校验文件。应用源码不在此仓库公开。
+这里只保存官网静态页面、公开展示图片和[产品短片《今晚，海边见》](https://henry-insomniac.github.io/todo-md/assets/todo-md-film.mp4)。Releases 提供编译后的安装包、ZIP 和 SHA-256 校验文件。应用源码不在此仓库公开。
 
 页面无第三方脚本、字体 CDN、分析追踪或前端框架。截图来自独立演示数据；界面图用于产品展示，不能直接在网页里编辑任务。
 
