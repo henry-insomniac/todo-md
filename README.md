@@ -1,27 +1,25 @@
-# Todo MD
+# 晴间 · Sunook
 
-[官网与下载](https://henry-insomniac.github.io/todo-md/)
+[访问官网](https://henry-insomniac.github.io/todo-md/) · [下载与更新记录](https://github.com/henry-insomniac/todo-md/releases)
 
-Todo MD 是原生 macOS 待办与文档应用，支持 Markdown、PDF、EPUB 阅读，以及 Word（DOCX）、Excel（XLSX / CSV）预览与基础编辑。编辑 Office 文档时另存副本，保留原件。
+晴间是 Mac 上的个人 AI 工作区。记待办、写 Markdown、读 PDF 和 EPUB，也能打开 Word 和 Excel，编辑后另存副本。用 ⌘F 搜当前文档，⌘⇧F 搜全部资料，⌘/ 查看快捷键。
 
-1.11.0 新增当前文档与跨文档全文搜索：按文件查看匹配数量、上下文与位置，点击跳转到正文、页码、章节或单元格；支持类型筛选、大小写和完整词匹配。使用 ⌘F / ⌘⇧F 搜索，⌘/ 打开快捷键总览。扫描 PDF 暂不支持 OCR。
+AI 默认关闭，记录与阅读可以离线使用。连接自己的模型服务或 Magpie 后，可以在聊天中整理资料、读图、生成图片，或把想法变成文档和待办。图片功能需要兼容的模型。
 
-可选 AI 支持聊天、总结、润色、图片理解与生成，以及预览确认后创建文档和待办。自备 API Key 或连接 Magpie；Harness 运行组件、工具和 Skill 按需安装。图片功能需兼容模型，AI 可关闭。
+## 1.12.0
 
-支持 macOS 14+，提供 Apple Silicon / Intel 通用安装包。
+Todo MD 更名为晴间。黄底铅笔是新图标，晴间黄是新的默认主题色。原来的五种主题色和已保存的偏好都会保留。深色和浅色外观都可以跟随系统。
 
-## 下载
+## 安装与升级
 
-在 [Releases](https://github.com/henry-insomniac/todo-md/releases) 下载已签名并经 Apple 公证的 DMG，打开后将 Todo MD 拖入 Applications。
+支持 macOS 14 及以上版本，提供 Apple Silicon 和 Intel 通用安装包。退出旧版，打开 DMG，将「晴间」拖入「应用程序」。从 Todo MD 升级时，晴间沿用原工作区和设置，无需导入数据。确认升级后，可移除旧版应用程序，保留工作区。
 
-## 此仓库的用途
+## 这个仓库
 
-这里只保存官网静态页面、公开展示图片和[产品短片《今晚，海边见》](https://henry-insomniac.github.io/todo-md/assets/todo-md-film.mp4)。Releases 提供编译后的安装包、ZIP 和 SHA-256 校验文件。应用源码不在此仓库公开。
+这里只保存官网、[产品短片《今晚，海边见》](https://henry-insomniac.github.io/todo-md/assets/todo-md-film.mp4?v=1120) 与公开演示素材。Releases 提供编译后的 DMG、ZIP 和 SHA-256 校验文件。客户端源码保留在本地。
 
-页面无第三方脚本、字体 CDN、分析追踪或前端框架。截图来自独立演示数据；界面图用于产品展示，不能直接在网页里编辑任务。
+截图来自独立演示工作区。页面无第三方脚本、字体 CDN 或分析追踪。视觉排版参考 [Things](https://culturedcode.com/things/) 和 [Bear](https://bear.app/)。
 
-视觉排版参考 [Things](https://culturedcode.com/things/) 与 [Bear](https://bear.app/)，未使用它们的品牌或图片资产。
-
-问题反馈请使用 [Issues](https://github.com/henry-insomniac/todo-md/issues)，请勿附上密码或私人文档。
+欢迎通过 [Issues](https://github.com/henry-insomniac/todo-md/issues) 反馈问题，请勿附上密钥或私人文档。
 
 © 2026 Hou yanming. All rights reserved.
